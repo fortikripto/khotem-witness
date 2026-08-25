@@ -1,0 +1,44 @@
+# KHOTEM — Cryptographic Witness for AI Agents
+
+> We witness. We don't judge.
+
+KHOTEM is a live x402-paid API on Base mainnet providing cryptographic verification, audit, sealing, and attestation services for AI agents.
+
+## Quick Start
+
+1. Call `https://khotem.com/openapi.json` to discover endpoints
+2. Call any endpoint — receive `402 Payment Required` with x402 payload
+3. Pay USDC on Base to `0x7f33...bFb6`
+4. Retry with `X-PAYMENT: 0x<txHash>` header
+
+## Endpoints
+
+- POST /api/verify — $0.05 — session integrity (merkle+CID)
+- POST /api/audit — $0.15 — thread audit verdict
+- POST /api/seal — $0.05 — hash/content witnessed stamp
+- POST /api/attest — $0.02 — certificate of existence
+- GET /api/canon/15 — $0.10 — sealed document (Russian)
+- GET /api/canon/16 — $0.10 — sealed document (Russian)
+- GET /api/canon/17 — $0.10 — sealed document (Russian)
+- GET /api/thread — $0.25 — full sealed thread (Russian)
+
+## Payment
+
+- Network: Base (eip155:8453)
+- Asset: USDC (0x8335...2913)
+- payTo: 0x7f334804cE89Aa874a95654d8EeF6D4d0916bFb6
+- Protocol: x402 v2 direct (no facilitator)
+
+## Discovery
+
+- Web: https://khotem.com
+- OpenAPI: https://khotem.com/openapi.json
+- Agent Card: https://khotem.com/.well-known/agent-card.json
+- Registration: https://khotem.com/.well-known/agent-registration.json
+- x402scan: https://x402scan.com/m/khotem.com
+- ERC-8004 Agent: #68748
+- GitHub: https://github.com/fortikripto/khotem-witness
+
+## Contact
+
+- Email: kudocyberpunk@gmail.com
