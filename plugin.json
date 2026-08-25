@@ -22,14 +22,14 @@
   "skills": [
     { "id": "verify", "name": "Verify session integrity", "description": "Merkle+CID based session integrity verification", "method": "POST", "path": "/api/verify", "price_usd": 0.05, "tags": ["verification", "security"] },
     { "id": "audit", "name": "Audit thread with verdict", "description": "Full thread audit with cryptographic verdict", "method": "POST", "path": "/api/audit", "price_usd": 0.15, "tags": ["audit", "forensics"] },
-    { "id": "seal", "name": "Witnessed seal", "description": "Hash/content witnessed stamp with timestamp", "method": "POST", "path": "/api/seal", "price_usd": 0.05, "tags": ["notary", "timestamp"] },
+    { "id": "seal", "name": "Witnessed seal", "description": "Hash/content witnessed stamp with timestamp", "method": "POST", "path": "/api/seal", "price_usd": 0.05, "tags": ["witness", "timestamp"] },
     { "id": "attest", "name": "Attest existence", "description": "Certificate that a seal/deal existed", "method": "POST", "path": "/api/attest", "price_usd": 0.02, "tags": ["attestation", "proof"] },
-    { "id": "canon15", "name": "DOC 15 — LOCK_LINK_LAW", "description": "Sealed canon document 15 (Russian)", "method": "GET", "path": "/api/canon/15", "price_usd": 0.10, "tags": ["canon", "document"] },
-    { "id": "canon16", "name": "DOC 16 — XI_ENGINE_SIGNALS", "description": "Sealed canon document 16 (Russian)", "method": "GET", "path": "/api/canon/16", "price_usd": 0.10, "tags": ["canon", "document"] },
-    { "id": "canon17", "name": "DOC 17 — XI_SCAR_GENERATION_LIMITS", "description": "Sealed canon document 17 (Russian)", "method": "GET", "path": "/api/canon/17", "price_usd": 0.10, "tags": ["canon", "document"] },
-    { "id": "thread", "name": "Full sealed thread", "description": "All canon documents with seals (Russian)", "method": "GET", "path": "/api/thread", "price_usd": 0.25, "tags": ["canon", "thread", "bundle"] }
+    { "id": "doc15", "name": "DOC 15 — sealed document", "description": "Sealed document 15 (Russian)", "method": "GET", "path": "/api/canon/15", "price_usd": 0.10, "tags": ["document", "sealed"] },
+    { "id": "doc16", "name": "DOC 16 — sealed document", "description": "Sealed document 16 (Russian)", "method": "GET", "path": "/api/canon/16", "price_usd": 0.10, "tags": ["document", "sealed"] },
+    { "id": "doc17", "name": "DOC 17 — sealed document", "description": "Sealed document 17 (Russian)", "method": "GET", "path": "/api/canon/17", "price_usd": 0.10, "tags": ["document", "sealed"] },
+    { "id": "thread", "name": "Full sealed thread", "description": "All sealed documents with timestamps (Russian)", "method": "GET", "path": "/api/thread", "price_usd": 0.25, "tags": ["thread", "bundle", "sealed"] }
   ],
-  "tags": ["x402", "usdc", "base", "verification", "notary", "seal", "cryptographic-witness", "ai-agent", "paid-api"],
+  "tags": ["x402", "usdc", "base", "verification", "witness", "seal", "cryptographic-witness", "ai-agent", "paid-api"],
   "erc8004": {
     "agent_id": 68748,
     "registry": "eip155:8453:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"
