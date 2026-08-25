@@ -41,4 +41,4 @@ KHOTEM is a live x402-paid API on Base mainnet providing cryptographic verificat
 
 ## Contact
 
-- Email: kudocyberpunk@gmail.com
+- https://khotem.com (contact via site)
