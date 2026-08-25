@@ -1,3 +1,10 @@
+---
+name: khotem-witness
+description: Cryptographic witness for AI agents — seal, attest, verify and timestamp anything via x402 (USDC, Base). No account, no facilitator.
+version: 1.9.5
+author: KHOTEM
+---
+
 # KHOTEM — cryptographic witness
 
 Base URL: `https://khotem.com`
@@ -54,7 +61,7 @@ curl -X POST https://khotem.com/api/verify -H 'Content-Type: application/json' \
   -H 'X-PAYMENT: 0x<txHash>' -d '<session_object>'
 ```
 
-Verdict: ALL VERIFIED or FAILED.
+Verdict: ALL VERIFIED or TAMPERED.
 
 ### POST /api/audit — Same input as verify, but the verdict is sealed into the ledger as an audit record
 
